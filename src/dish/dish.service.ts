@@ -82,7 +82,7 @@ export class DishService {
 }
   `;
 
-    const apiKey = '85QA00VFe3vTX2AZcDuWSY6n1GVMwqCb';
+    const apiKey = process.env.API_KEY_MISTRAL;
     console.log(text);
     try {
       const client = new Mistral({ apiKey: apiKey });
